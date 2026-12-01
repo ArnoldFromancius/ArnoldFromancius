@@ -1,41 +1,45 @@
-# 👋 Hi, I'm Arnold Fromancius
+# Hi, I'm Arnold Fromancius
 
-**Jack-of-all-trades IT Technician** who can seamlessly switch between systems and application-level programming. Whether it’s fixing networks, writing backend logic, building web interfaces, or debugging servers — I adapt to whatever role needs filling.
-
----
-
-### 💻 What I Do
-
-- 🧠 **Systems & Application Programming** – C on Linux is my happy place. I enjoy understanding how things work under the hood.
-- 🌐 **Web Development** – Experience with PHP, MySQL, HTML/CSS, and currently learning JS.
-- 🐧 **Linux Lover** – Comfortable working in CLI environments. I like scripting and automating tasks.
-- 💼 **Tech Generalist** – I’ve worked as a digital marketing consultant, supported users in real-world IT environments, and built custom software solutions.
+**Systems & Backend Developer (C, Python, Linux) | Automotive Diagnostics & IoT Telemetry**
+I build reliable software from the hardware layer up. With a foundation in low-level C programming on Linux
+and hands-on experience in automotive diagnostics (ECU programming, CAN-bus  analysis, and OBD-II telemetry), 
+I bridge the gap between physical machinery and scalable backend systems.
 
 ---
 
-### 🔧 Tools & Technologies
+### 💻 Core Focus Areas
 
-- 💻 C, Python, PHP, Bash
-- 🗄️ MySQL, SQLite
-- 🌐 HTML, CSS, Javascript
-- 🐧 Linux, Windows, Android
-- ⚙️ Make, Git
+- 🧠 **Systems & Network Programming** – Writing memory-safe, performant code in C on Linux, including custom socket communication and protocol parsing.
+- 🌐 **Backend & Telemetry Development** – Building Python APIss and real-time data ingestion pipelines for vehicle diagnostics and fleet monitoring(ELM327, OBD-II, MQTT/HTTP).
+- 🐧 **Automotive Electronics & Diagnostics** – Practical field experience with ECU bench/boot flashing, CAN-bus waveform analysis, and automotive electronic diagnostics.
 
 ---
 
-### 📌 Featured Projects
+### 🔧 Technical Stack
 
-- 🕹️ [LAN Checkers Game](https://github.com/ArnoldFromancius/lan-checkers-game)  
+- **Languages:** C, Python, PHP, Bash, SQL, JavaScript(HTML/CSS)
+- **Backend & Databases:** FastAPI / Flask, PostgreSQL, MySQL, SQLite, REST APIs
+- **Systems & Tools** Linux(CLI/Scripting), Git, Make, Socket Programming, Docker
+- **Hardware & Protocols:** OBD-II / ELM327, CAN-Bus, Oscilloscope Signal Analysis, ECU Flashing 
+
+---
+
+### 📌 Featured & Active Projects
+
+- 🕹️ [Chip 8 Emulator](https://github.com/ArnoldFromancius/chip8-emulator)  
+  A CHIP-8 emulator implemented in Python from scratch, with Pygame providing graphics rendering, keyboard input and audio output.
+  
+- 🧱 [LAN Checkers Game](https://github.com/ArnoldFromancius/lan-checkers-game)  
   A socket-based two-player checkers game for LAN. Built in C, designed to be cross-platform.
 
-- 🧱 [Foundational C Projects](https://github.com/ArnoldFromancius/foundational-c-projects)  
+- 💼  [Foundational C Projects](https://github.com/ArnoldFromancius/foundational-c-projects)  
   A growing collection of small C programs demonstrating systems-level concepts and algorithms.
 
 ---
 
-### 📫 Contact
+### 📫 Connect & Work With Me
 
-- 🌍 Website: [fromancius.com](https://fromancius.com)
+- 🌍 Portfolio: [fromancius.com](https://fromancius.com)
 - 📧 Email: [mail@fromancius.com](mailto:mail@fromancius.com)
 
 ---
