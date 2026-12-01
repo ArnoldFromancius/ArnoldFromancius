@@ -1,6 +1,7 @@
 # Hi, I'm Arnold Fromancius
 
 **Systems & Backend Developer (C, Python, Linux) | Automotive Diagnostics & IoT Telemetry**
+
 I build reliable software from the hardware layer up. With a foundation in low-level C programming on Linux
 and hands-on experience in automotive diagnostics (ECU programming, CAN-bus  analysis, and OBD-II telemetry), 
 I bridge the gap between physical machinery and scalable backend systems.
